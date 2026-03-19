@@ -1,0 +1,7 @@
+C:\Users\antoi\source\repos\Composite_Compu\bin\Debug\Composite_Compu.exe.config
+C:\Users\antoi\source\repos\Composite_Compu\bin\Debug\Composite_Compu.exe
+C:\Users\antoi\source\repos\Composite_Compu\bin\Debug\Composite_Compu.pdb
+C:\Users\antoi\source\repos\Composite_Compu\obj\Debug\Composite_Compu.csproj.AssemblyReference.cache
+C:\Users\antoi\source\repos\Composite_Compu\obj\Debug\Composite_Compu.csproj.CoreCompileInputs.cache
+C:\Users\antoi\source\repos\Composite_Compu\obj\Debug\Composite_Compu.exe
+C:\Users\antoi\source\repos\Composite_Compu\obj\Debug\Composite_Compu.pdb
